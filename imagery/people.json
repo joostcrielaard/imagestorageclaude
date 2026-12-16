@@ -1,4 +1,6 @@
 [
   {"name": "Kylian", "file": "kylian.jpg", "note": "met skihelm"},
-  {"name": "Jente", "file": "jente.jpg", "note": "selfie bij meer"}
+  {"name": "Jente", "file": "jente.jpg", "note": "selfie bij meer"},
+  {"name": "Ties", "file": "ties.jpg", "note": "met helm op paard"},
+  {"name": "Nadja", "file": null, "note": "foto volgt"}
 ]
